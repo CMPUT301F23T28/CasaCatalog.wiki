@@ -3,7 +3,7 @@ CasaCatalog is a state-of-the-art application for managing your valuable at-home
 ## Project Part One
 - [CRC Cards](CRC-Cards)
 - [Storyboard](Storyboard)
-- [User Interface Mockups](User Interface Mockups)
+- [User Interface Mockups](User-Interface-Mockups)
 
 ## Team
 - Craig (clobo)

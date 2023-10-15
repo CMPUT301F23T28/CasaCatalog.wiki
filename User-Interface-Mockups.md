@@ -15,7 +15,7 @@
 ## Item Detail Activity
 ---
 | ![space-1.jpg](http://www.storywarren.com/wp-content/uploads/2016/09/space-1.jpg) | 
-|:--:| 
+|:--| 
 | The item detail activity acts as a adding and editing page for items. Can also add serial number information by taking a photo. |
 | User stories: |
 

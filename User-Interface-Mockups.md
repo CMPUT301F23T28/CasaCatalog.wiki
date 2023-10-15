@@ -2,14 +2,7 @@
 ---
 | ![space-1.jpg](http://www.storywarren.com/wp-content/uploads/2016/09/space-1.jpg) | 
 |:--:| 
-| The homepage contains: 
-- Sum of item approximate costs
-- Profile link
-- Filter button
-- Sort button
-- List of items
-- Add new item button
-- (HIDDEN) Delete button when item is long-pressed |
+| The homepage contains: <br />Sum of item approximate costs<br />Profile link<br />Filter button<br />Sort button<br />List of items<br />Add new item button<br />(HIDDEN) Delete button when item is long-pressed |
 | User stories: |
 
 ## Sort and Filter Fragments

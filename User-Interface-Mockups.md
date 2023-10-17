@@ -4,7 +4,7 @@
 |:--| 
 | The homepage contains: <br />Sum of item approximate costs<br />Profile link<br />Filter button<br />Sort button<br />List of items<br />Add new item button<br />(HIDDEN) Delete button when item is long-pressed |
 | User stories: |
-|### US (01.01.01)
+### US (01.01.01)
 * Click a button that will lead to the detail page
 ### US (01.04.01)
 * Items able to be deleted on the item list page
@@ -13,7 +13,7 @@
 ### US (02.02.01)
 * Can see the estimated value of items in the list at the top left of the page
 ### US (02.03.01)
-* You can delete selected items on the item list page|
+* You can delete selected items on the item list page
 
 ## Sort and Filter Fragments
 ---

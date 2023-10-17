@@ -1,36 +1,5 @@
 ## Homepage & Items List Activity
 ---
-| ![space-1.jpg](http://www.storywarren.com/wp-content/uploads/2016/09/space-1.jpg) | 
-|:--| 
-| The homepage contains: <br />Sum of item approximate costs<br />Profile link<br />Filter button<br />Sort button<br />List of items<br />Add new item button<br />(HIDDEN) Delete button when item is long-pressed |
-| User stories: |
-### US (01.01.01)
-* Click a button that will lead to the detail page
-### US (01.04.01)
-* Items able to be deleted on the item list page
-### US (02.01.01)
-* List of items displayed on the item list page
-### US (02.02.01)
-* Can see the estimated value of items in the list at the top left of the page
-### US (02.03.01)
-* You can delete selected items on the item list page
-
-## Sort and Filter Fragments
----
-| ![space-1.jpg](http://www.storywarren.com/wp-content/uploads/2016/09/space-1.jpg) | 
-|:--| 
-| The sort and filter fragments will pop up from their corresponding buttons on the homepage. They allow the user to set sorting and filtering properties to apply to the homepage. |
-| User stories: |
-### US (02.05.01)
-* You can filter items by date range on the filter fragment
-### US (02.06.01)
-* You can filter items by keywords on the filter fragment
-### US (02.07.01)
-* You can filter items by make on the filter fragment
-### US (03.05.01)
-* You can filter items by tag on the filter fragment
-## Homepage & Items List Activity
----
 
 | **Homepage Features** | **User Stories** |
 |:---------------------:|-------------------|

@@ -3,7 +3,7 @@
 
 | **Homepage Features** | **User Stories** |
 |:---------------------:|-------------------|
-| [Item Lists Page.png](https://github.com/CMPUT301F23T28/CasaCatalog/blob/main/docs/userInterfaceMockups/Item%20Lists%20Page.png) <br />The homepage contains: <br />- Sum of item approximate costs <br />- Profile link <br />- Filter button <br />- Sort button <br />- List of items <br />- Add new item button <br />(HIDDEN) Delete button when item is long-pressed | - US (01.01.01): Click a button that will lead to the detail page<br />- US (01.04.01): Items able to be deleted on the item list page<br />- US (02.01.01): List of items displayed on the item list page<br />- US (02.02.01): Can see the estimated value of items in the list at the top left of the page<br />- US (02.03.01): You can delete selected items on the item list page |
+| ![Items List Page](https://github.com/CMPUT301F23T28/CasaCatalog/blob/main/docs/userInterfaceMockups/Item%20Lists%20Page.png) <br />The homepage contains: <br />- Sum of item approximate costs <br />- Profile link <br />- Filter button <br />- Sort button <br />- List of items <br />- Add new item button <br />(HIDDEN) Delete button when item is long-pressed | - US (01.01.01): Click a button that will lead to the detail page<br />- US (01.04.01): Items able to be deleted on the item list page<br />- US (02.01.01): List of items displayed on the item list page<br />- US (02.02.01): Can see the estimated value of items in the list at the top left of the page<br />- US (02.03.01): You can delete selected items on the item list page |
 
 ## Sort and Filter Fragments
 ---

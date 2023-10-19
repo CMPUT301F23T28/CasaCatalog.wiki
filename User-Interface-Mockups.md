@@ -1,4 +1,4 @@
-# Homepage & Items List Activity
+## Homepage & Items List Activity
 ---
 
 | **Homepage Features** | **User Stories** |
@@ -32,3 +32,4 @@
 | **Tag Selection & Management Features** | **User Stories** |
 |:---------------------------------------:|-------------------|
 | ![Tag Selection & Management Features](https://github.com/CMPUT301F23T28/CasaCatalog/blob/main/docs/userInterfaceMockups/Tags%20Page.png) <br />Allows the user to select tags to assign to an item, and to create new tags. | - US (03.01.01): You can add tags for categorization<br />- US (03.02.01): You can specify one or more tags for an item |
+

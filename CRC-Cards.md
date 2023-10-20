@@ -33,10 +33,11 @@
 
 **Collaborators**: [ItemDatabase](#ItemDatabase)
 
-# Tags
-- Adds tag to tag database when new tag is discovered
+# Tag
+- Represents a user-made attribute that can be applied to an item
+- Stored in [TagDatabase](#TagDatabase) unique to each profile
 
-**Collaborators**: [Item](#Item)
+**Collaborators**: [Item](#Item), [TagDatabase](#TagDatabase)
 
 # TagDatabase
 - Database of all existing tags
@@ -58,7 +59,7 @@
 
 # User
 - Store username of user
-- Store ItemDatabase for each unique user
-- Retrieve ItemDatabase depending on current user
+- Store [ItemDatabase](#ItemDatabase) for each unique user
+- Retrieve [ItemDatabase](#ItemDatabase) depending on current user
 
 **Collaborators**: [ItemDatabase](#ItemDatabase), [Tags](#Tags)

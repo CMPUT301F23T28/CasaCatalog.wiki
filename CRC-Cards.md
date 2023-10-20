@@ -59,7 +59,7 @@
 
 # User
 - Store username of user
-- Store [ItemDatabase](#ItemDatabase) for each unique user
-- Retrieve [ItemDatabase](#ItemDatabase) depending on current user
+- Store [ItemDatabase](#ItemDatabase) and [TagDatabase](#TagDatabase) for each unique user
+- Retrieve [ItemDatabase](#ItemDatabase) and [TagDatabase](#TagDatabase) depending on current user
 
-**Collaborators**: [ItemDatabase](#ItemDatabase), [Tags](#Tags)
+**Collaborators**: [ItemDatabase](#ItemDatabase), [Tags](#Tags), [TagDatabase](#TagDatabase)

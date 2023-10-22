@@ -1,3 +1,3 @@
-| Citation Name | Citation URL/Source |
-|---------------|---------------------|
-|               |                     |
+| Citation Name | Citation URL/Source | Reason for Citation |
+|---------------|---------------------|---------------------|
+|               |                     |                     |

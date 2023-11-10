@@ -63,3 +63,24 @@
 - Retrieve [ItemDatabase](#ItemDatabase) and [TagDatabase](#TagDatabase) depending on current user
 
 **Collaborators**: [ItemDatabase](#ItemDatabase), [Tags](#Tags), [TagDatabase](#TagDatabase)
+
+
+# Database
+- Provides a singleton structure for accessing the TagDatabase within the application.
+
+**Collaborators**: [TagDatabase](#TagDatabase), [UserDatabase](#UserDatabase)
+
+# DatabaseHandler
+- Handles activities related to the item database
+
+**Collaborators**: [FirebaseFirestore](#FirebaseFirestore)[CollectionReference](#CollectionReference)
+
+# TagDatabase
+- Manages the operations related to Tag storage and retrieval in Firestore.
+
+**Collaborators**: [FirebaseFirestore](#FirebaseFirestore), [CollectionReference](#CollectionReference)
+
+# UserDatabase
+- Manages the operations related to User storage and retrieval in Firestore.
+
+**Collaborators**: [User](#User), [FirebaseFirestore](#FirebaseFirestore), [CollectionReference](#CollectionReference)

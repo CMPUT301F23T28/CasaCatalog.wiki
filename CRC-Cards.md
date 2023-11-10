@@ -108,4 +108,4 @@
 # User
 - Represents a user with a name property.
 
-**Collaborators**: 
+**Collaborators**: [UserDatabase](#UserDatabase), [TagDatabase](#TagDatabase)

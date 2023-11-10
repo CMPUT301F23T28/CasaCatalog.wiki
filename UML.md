@@ -1,1 +1,1 @@
-![UMLCasaCatalog.pdf](https://github.com/CMPUT301F23T28/CasaCatalog/blob/main/docs/uml/UMLCasaCatalog.pdf)
+![UMLCasaCatalog.pdf](https://github.com/CMPUT301F23T28/CasaCatalog/blob/main/docs/uml/UMLCasaCatalog.png)

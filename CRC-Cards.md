@@ -4,11 +4,6 @@
 
 **Collaborators**: [ItemDatabase](#ItemDatabase), [Filter](#Filter), [Sort](#Sort), [Scanner](#Scanner), [User](#User), [Tag](#Tag), [Camera](#Tag)
 
-# ItemDatabase
-- Holds all items that particular user stored on application
-- Adds, removes, or modifies item attributes
-
-**Collaborators**: [Item](#Item)
 
 # Camera
 - Takes a photo from phone
@@ -84,3 +79,33 @@
 - Manages the operations related to User storage and retrieval in Firestore.
 
 **Collaborators**: [User](#User), [FirebaseFirestore](#FirebaseFirestore), [CollectionReference](#CollectionReference)
+
+# ItemHolder
+- A RecyclerView ViewHolder that stores all data related to rendering an item in the ItemList
+
+**Collaborators**: [TextView](#TextView), [ChipGroup](#ChipGroup)
+
+# ItemListAdapter
+- A RecyclerView adapter linking ItemHolder's data to the ItemList
+**Collaborators**: [CollectionReference](#CollectionReference) 
+
+# TagHolder
+- ViewHolder for a tag item in a RecyclerView, used in TagsListAdapter. It holds the view for an individual tag and its associated data.
+
+**Collaborators**: [TextView](#TextView)
+
+# TagsListAdapter
+- Adapter for providing views that represent items in a data set of tags.
+
+**Collaborators**: [RecyclerView](#RecyclerView)
+
+
+# ItemHandler
+- Handles operations related to items such as adding, deleting, and retrieving items from the database.
+
+**Collaborators**: [DatabaseHandler](#DatabaseHandler)
+
+# User
+- Represents a user with a name property.
+
+**Collaborators**: 

@@ -1,1 +1,1 @@
-![CasaCatalog](https://github.com/CMPUT301F23T28/CasaCatalog/assets/53113883/81cf1446-bda9-496a-922a-709b64c34844)
+![CasaCatalogStoryboard](https://github.com/CMPUT301F23T28/CasaCatalog/assets/74285039/030e2f41-b339-49cc-9595-e41583e4567d)
